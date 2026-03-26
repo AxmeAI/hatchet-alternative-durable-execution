@@ -1,0 +1,38 @@
+{
+  "scenario_id": "hatchet-alternative.demo.v1",
+  "title": "Hatchet alternative - ML training pipeline with durable delivery",
+  "description": "Task runner processes ML training pipelines via SSE stream delivery. No Hatchet workers, no task queue configuration, no workflow engine. One intent with durable delivery built in.",
+
+  "agents": [
+    {
+      "role": "task_runner",
+      "address": "hatchet-alt-runner-demo",
+      "display_name": "Task Runner Agent",
+      "delivery_mode": "stream",
+      "create_if_missing": true
+    }
+  ],
+
+  "workflow": {
+    "steps": [
+      {
+        "step_id": "run_task",
+        "tool_id": "tool.agent.task.v1",
+        "assigned_to": "task_runner",
+        "step_deadline_seconds": 120
+      }
+    ]
+  },
+
+  "intent": {
+    "type": "intent.tasks.run.v1",
+    "payload": {
+      "task_id": "TASK-2026-5567",
+      "task_type": "ml_training_pipeline",
+      "model": "fraud-detector-v3",
+      "dataset": "transactions-2026-q1",
+      "epochs": 50
+    },
+    "max_delivery_attempts": 3
+  }
+}
