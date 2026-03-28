@@ -1,7 +1,5 @@
 # Hatchet Alternative - Durable Execution
 
-AXME is a coordination infrastructure for durable execution of long-running intents across distributed systems.
-
 Hatchet gives you durable task execution with workers and queues. But it stops at machine-to-machine workflows. Need a human to approve a model before deployment? Need to coordinate across multiple agents? Need protocol-level delivery guarantees instead of queue-level retries? Build it yourself. AXME handles human-in-the-loop, multi-agent coordination, and delivery guarantees at the protocol level.
 
 > **Alpha** - Built with [AXME](https://github.com/AxmeAI/axme) (AXP Intent Protocol).
