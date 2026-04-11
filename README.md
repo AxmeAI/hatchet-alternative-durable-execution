@@ -3,7 +3,7 @@
 Hatchet gives you durable task execution with workers and queues. But it stops at machine-to-machine workflows. Need a human to approve a model before deployment? Need to coordinate across multiple agents? Need protocol-level delivery guarantees instead of queue-level retries? Build it yourself. AXME handles human-in-the-loop, multi-agent coordination, and delivery guarantees at the protocol level.
 
 > **Alpha** - Built with [AXME](https://github.com/AxmeAI/axme) (AXP Intent Protocol).
-> [cloud.axme.ai](https://cloud.axme.ai) - [hello@axme.ai](mailto:hello@axme.ai)
+> [cloud.axme.ai](https://cloud.axme.ai) - [contact@axme.ai](mailto:contact@axme.ai)
 
 ---
 
